@@ -1,0 +1,683 @@
+{
+  "site": {
+    "name": {
+      "en": "AI Generating Hub",
+      "ja": "AI Generating Hub"
+    },
+    "tagline": {
+      "en": "Discover, compare, and choose generative AI tools.",
+      "ja": "生成AIツールを見つけて、比較して、選ぶ。"
+    },
+    "locales": [
+      "en",
+      "ja"
+    ],
+    "defaultLocale": "en"
+  },
+  "taxonomy": {
+    "categories": [
+      {
+        "slug": "ai-3d",
+        "name": {
+          "en": "AI 3D",
+          "ja": "AI 3D"
+        }
+      },
+      {
+        "slug": "ai-agent",
+        "name": {
+          "en": "AI Agents",
+          "ja": "AIエージェント"
+        }
+      },
+      {
+        "slug": "ai-automation",
+        "name": {
+          "en": "Automation",
+          "ja": "業務自動化"
+        }
+      },
+      {
+        "slug": "ai-chatbot",
+        "name": {
+          "en": "AI Chatbots",
+          "ja": "AIチャットボット"
+        }
+      },
+      {
+        "slug": "ai-coding",
+        "name": {
+          "en": "AI Coding",
+          "ja": "AIコーディング"
+        }
+      },
+      {
+        "slug": "ai-data-analysis",
+        "name": {
+          "en": "Data Analysis",
+          "ja": "データ分析"
+        }
+      },
+      {
+        "slug": "ai-design",
+        "name": {
+          "en": "AI Design",
+          "ja": "AIデザイン"
+        }
+      },
+      {
+        "slug": "ai-education",
+        "name": {
+          "en": "Education",
+          "ja": "教育・学習"
+        }
+      },
+      {
+        "slug": "ai-image-generation",
+        "name": {
+          "en": "Image Generation",
+          "ja": "画像生成"
+        }
+      },
+      {
+        "slug": "ai-knowledge",
+        "name": {
+          "en": "Knowledge Management",
+          "ja": "知識管理"
+        }
+      },
+      {
+        "slug": "ai-legal",
+        "name": {
+          "en": "Legal",
+          "ja": "法務・契約"
+        }
+      },
+      {
+        "slug": "ai-marketing",
+        "name": {
+          "en": "Marketing & Social",
+          "ja": "マーケ・SNS"
+        }
+      },
+      {
+        "slug": "ai-music",
+        "name": {
+          "en": "Music Generation",
+          "ja": "音楽生成"
+        }
+      },
+      {
+        "slug": "ai-nocode",
+        "name": {
+          "en": "No-Code",
+          "ja": "ノーコード"
+        }
+      },
+      {
+        "slug": "ai-office",
+        "name": {
+          "en": "Office & Docs",
+          "ja": "オフィス・文書"
+        }
+      },
+      {
+        "slug": "ai-productivity",
+        "name": {
+          "en": "AI Productivity",
+          "ja": "AI Productivity"
+        }
+      },
+      {
+        "slug": "ai-research",
+        "name": {
+          "en": "Research",
+          "ja": "リサーチ"
+        }
+      },
+      {
+        "slug": "ai-security",
+        "name": {
+          "en": "AI Security",
+          "ja": "AI Security"
+        }
+      },
+      {
+        "slug": "ai-transcription",
+        "name": {
+          "en": "AI Transcription",
+          "ja": "AI Transcription"
+        }
+      },
+      {
+        "slug": "ai-translation",
+        "name": {
+          "en": "Translation",
+          "ja": "翻訳"
+        }
+      },
+      {
+        "slug": "ai-video-editing",
+        "name": {
+          "en": "AI Video Editing",
+          "ja": "AI Video Editing"
+        }
+      },
+      {
+        "slug": "ai-video-generation",
+        "name": {
+          "en": "AI Video Generation",
+          "ja": "AI Video Generation"
+        }
+      },
+      {
+        "slug": "ai-voice",
+        "name": {
+          "en": "Voice Synthesis",
+          "ja": "音声合成"
+        }
+      },
+      {
+        "slug": "ai-writing",
+        "name": {
+          "en": "Writing",
+          "ja": "ライティング"
+        }
+      },
+      {
+        "slug": "ai-video",
+        "name": {
+          "en": "AI Video",
+          "ja": "動画生成"
+        }
+      }
+    ],
+    "useCases": [
+      {
+        "slug": "app-building",
+        "name": {
+          "en": "App Building",
+          "ja": "アプリ開発"
+        }
+      },
+      {
+        "slug": "blog-writing",
+        "name": {
+          "en": "Blog Writing",
+          "ja": "ブログ執筆"
+        }
+      },
+      {
+        "slug": "customer-support",
+        "name": {
+          "en": "Customer Support",
+          "ja": "カスタマーサポート"
+        }
+      },
+      {
+        "slug": "data-analysis",
+        "name": {
+          "en": "Data Analysis",
+          "ja": "データ分析"
+        }
+      },
+      {
+        "slug": "image-editing",
+        "name": {
+          "en": "Image Editing",
+          "ja": "画像編集"
+        }
+      },
+      {
+        "slug": "learning",
+        "name": {
+          "en": "Learning",
+          "ja": "学習"
+        }
+      },
+      {
+        "slug": "meeting-minutes",
+        "name": {
+          "en": "Meeting Minutes",
+          "ja": "議事録"
+        }
+      },
+      {
+        "slug": "research",
+        "name": {
+          "en": "Research",
+          "ja": "調査・リサーチ"
+        }
+      },
+      {
+        "slug": "slide-creation",
+        "name": {
+          "en": "Slide Creation",
+          "ja": "スライド作成"
+        }
+      },
+      {
+        "slug": "sns-content",
+        "name": {
+          "en": "Sns Content",
+          "ja": "SNSコンテンツ"
+        }
+      },
+      {
+        "slug": "video-creation",
+        "name": {
+          "en": "Video Creation",
+          "ja": "動画制作"
+        }
+      },
+      {
+        "slug": "workflow-automation",
+        "name": {
+          "en": "Workflow Automation",
+          "ja": "ワークフロー自動化"
+        }
+      }
+    ],
+    "tags": [
+      {
+        "slug": "ai-character",
+        "name": {
+          "en": "AI Character",
+          "ja": "AIキャラクター"
+        }
+      },
+      {
+        "slug": "api",
+        "name": {
+          "en": "API",
+          "ja": "API"
+        }
+      },
+      {
+        "slug": "app",
+        "name": {
+          "en": "App",
+          "ja": "アプリ"
+        }
+      },
+      {
+        "slug": "chrome-extension",
+        "name": {
+          "en": "Chrome Extension",
+          "ja": "Chrome拡張"
+        }
+      },
+      {
+        "slug": "commercial-use",
+        "name": {
+          "en": "Commercial Use",
+          "ja": "商用利用可"
+        }
+      },
+      {
+        "slug": "desktop",
+        "name": {
+          "en": "Desktop",
+          "ja": "デスクトップ"
+        }
+      },
+      {
+        "slug": "discount",
+        "name": {
+          "en": "Discount",
+          "ja": "割引"
+        }
+      },
+      {
+        "slug": "early-access",
+        "name": {
+          "en": "Early Access",
+          "ja": "アーリーアクセス"
+        }
+      },
+      {
+        "slug": "free",
+        "name": {
+          "en": "Free",
+          "ja": "無料"
+        }
+      },
+      {
+        "slug": "freemium",
+        "name": {
+          "en": "Freemium",
+          "ja": "フリーミアム"
+        }
+      },
+      {
+        "slug": "japan",
+        "name": {
+          "en": "Japan",
+          "ja": "日本向け"
+        }
+      },
+      {
+        "slug": "lifetime",
+        "name": {
+          "en": "Lifetime",
+          "ja": "買い切り"
+        }
+      },
+      {
+        "slug": "mcp",
+        "name": {
+          "en": "MCP",
+          "ja": "MCP"
+        }
+      },
+      {
+        "slug": "no-login-required",
+        "name": {
+          "en": "No Login Required",
+          "ja": "ログイン不要"
+        }
+      },
+      {
+        "slug": "open-source",
+        "name": {
+          "en": "Open Source",
+          "ja": "オープンソース"
+        }
+      },
+      {
+        "slug": "work-bgm",
+        "name": {
+          "en": "Work Bgm",
+          "ja": "Work Bgm"
+        }
+      }
+    ],
+    "features": [
+      {
+        "slug": "automated-testing-debugging",
+        "name": {
+          "en": "Automated Testing Debugging",
+          "ja": "自動テスト・デバッグ"
+        }
+      },
+      {
+        "slug": "cli-integration",
+        "name": {
+          "en": "CLI Integration",
+          "ja": "CLI連携"
+        }
+      },
+      {
+        "slug": "github-integration",
+        "name": {
+          "en": "Github Integration",
+          "ja": "GitHub連携"
+        }
+      },
+      {
+        "slug": "multi-file-code-editing",
+        "name": {
+          "en": "Multi File Code Editing",
+          "ja": "複数ファイル編集"
+        }
+      },
+      {
+        "slug": "natural-language-code-editing",
+        "name": {
+          "en": "Natural Language Code Editing",
+          "ja": "自然言語でコード編集"
+        }
+      },
+      {
+        "slug": "project-context-understanding",
+        "name": {
+          "en": "Project Context Understanding",
+          "ja": "プロジェクト文脈理解"
+        }
+      }
+    ]
+  },
+  "tools": [
+    {
+      "slug": "chatgpt",
+      "sourceSlug": "chatgpt",
+      "name": "ChatGPT",
+      "vendor": "OpenAI",
+      "categories": [
+        "ai-chatbot",
+        "ai-writing",
+        "ai-coding"
+      ],
+      "useCases": [
+        "blog-writing",
+        "research",
+        "meeting-minutes"
+      ],
+      "pricing": "freemium",
+      "website": "https://chatgpt.com",
+      "summary": {
+        "en": "Conversational AI for writing, research, coding, and agent-style workflows.",
+        "ja": "文章作成・調査・コーディングやエージェント作業向けの対話型AI。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "claude",
+      "sourceSlug": "claude2",
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "categories": [
+        "ai-chatbot",
+        "ai-writing",
+        "ai-coding"
+      ],
+      "useCases": [
+        "blog-writing",
+        "research"
+      ],
+      "pricing": "freemium",
+      "website": "https://claude.ai",
+      "summary": {
+        "en": "Long-context assistant strong at analysis, writing, and coding help.",
+        "ja": "長文理解に強く、分析・執筆・コーディング支援が得意なアシスタント。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "google-gemini",
+      "sourceSlug": "google-gemini",
+      "name": "Google Gemini",
+      "vendor": "Google",
+      "categories": [
+        "ai-chatbot",
+        "ai-writing"
+      ],
+      "useCases": [
+        "research",
+        "blog-writing"
+      ],
+      "pricing": "freemium",
+      "website": "https://gemini.google.com",
+      "summary": {
+        "en": "Google multimodal AI for chat, research, and Workspace integration.",
+        "ja": "チャット・調査・Workspace連携に使えるGoogleのマルチモーダルAI。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "midjourney",
+      "sourceSlug": "midjourney",
+      "name": "Midjourney",
+      "vendor": "Midjourney",
+      "categories": [
+        "ai-image-generation"
+      ],
+      "useCases": [
+        "image-editing"
+      ],
+      "pricing": "paid",
+      "website": "https://www.midjourney.com",
+      "summary": {
+        "en": "Text-to-image generation focused on high-quality artistic visuals.",
+        "ja": "高品質なビジュアル生成に強いテキストから画像を作るAI。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "runway",
+      "sourceSlug": "runway",
+      "name": "Runway",
+      "vendor": "Runway",
+      "categories": [
+        "ai-video"
+      ],
+      "useCases": [
+        "video-creation"
+      ],
+      "pricing": "freemium",
+      "website": "https://runwayml.com",
+      "summary": {
+        "en": "Generative video toolkit for creators and production teams.",
+        "ja": "クリエイターや制作チーム向けの生成AI動画ツール。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "heygen",
+      "sourceSlug": "heygen",
+      "name": "HeyGen",
+      "vendor": "HeyGen",
+      "categories": [
+        "ai-video"
+      ],
+      "useCases": [
+        "video-creation"
+      ],
+      "pricing": "freemium",
+      "website": "https://www.heygen.com",
+      "summary": {
+        "en": "AI avatar and video generation for marketing and training content.",
+        "ja": "マーケや研修向けのAIアバター・動画生成サービス。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "notionai",
+      "sourceSlug": "notionai",
+      "name": "Notion AI",
+      "vendor": "Notion",
+      "categories": [
+        "ai-writing",
+        "ai-office"
+      ],
+      "useCases": [
+        "blog-writing",
+        "meeting-minutes"
+      ],
+      "pricing": "freemium",
+      "website": "https://www.notion.so/product/ai",
+      "summary": {
+        "en": "Writing and knowledge workflows inside Notion workspaces.",
+        "ja": "Notionワークスペース内で執筆やナレッジ整理を支援するAI。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "github-copilot",
+      "sourceSlug": "github-copilot",
+      "name": "GitHub Copilot",
+      "vendor": "GitHub",
+      "categories": [
+        "ai-coding"
+      ],
+      "useCases": [],
+      "pricing": "paid",
+      "website": "https://github.com/features/copilot",
+      "summary": {
+        "en": "AI pair programmer for code completion and chat in the IDE.",
+        "ja": "IDE上で補完やチャットができるAIペアプログラミングツール。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "cursor",
+      "sourceSlug": "cursor",
+      "name": "Cursor",
+      "vendor": "Anysphere",
+      "categories": [
+        "ai-coding"
+      ],
+      "useCases": [],
+      "pricing": "freemium",
+      "website": "https://cursor.com",
+      "summary": {
+        "en": "AI-native code editor for multi-file editing and agent workflows.",
+        "ja": "複数ファイル編集やエージェント作業向けのAIネイティブコードエディタ。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "n8n",
+      "sourceSlug": "n8n",
+      "name": "n8n",
+      "vendor": "n8n",
+      "categories": [
+        "ai-automation",
+        "ai-agent"
+      ],
+      "useCases": [],
+      "pricing": "freemium",
+      "website": "https://n8n.io",
+      "summary": {
+        "en": "Workflow automation platform with AI nodes and self-host options.",
+        "ja": "AIノードやセルフホストに対応したワークフロー自動化プラットフォーム。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "notebooklm",
+      "sourceSlug": "notebooklm",
+      "name": "NotebookLM",
+      "vendor": "Google",
+      "categories": [
+        "ai-knowledge",
+        "ai-chatbot"
+      ],
+      "useCases": [
+        "research"
+      ],
+      "pricing": "freemium",
+      "website": "https://notebooklm.google.com",
+      "summary": {
+        "en": "Source-grounded research notebook that turns documents into insights.",
+        "ja": "資料を根拠に調査・要約できるソース接地型リサーチノート。"
+      },
+      "featured": true
+    },
+    {
+      "slug": "lovable",
+      "sourceSlug": "lovable",
+      "name": "Lovable",
+      "vendor": "Lovable",
+      "categories": [
+        "ai-coding",
+        "ai-nocode"
+      ],
+      "useCases": [],
+      "pricing": "freemium",
+      "website": "https://lovable.dev",
+      "summary": {
+        "en": "AI app builder that turns prompts into full-stack web apps.",
+        "ja": "プロンプトからフルスタックWebアプリを作るAIアプリビルダー。"
+      },
+      "featured": true
+    }
+  ],
+  "stats": {
+    "sourceToolsObserved": 564,
+    "categories": 24,
+    "useCases": 12,
+    "tags": 16,
+    "features": 6
+  }
+}

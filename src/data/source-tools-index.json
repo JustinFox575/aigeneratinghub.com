@@ -1,0 +1,2258 @@
+[
+  {
+    "slug": "10web",
+    "name": "10Web"
+  },
+  {
+    "slug": "3keigo",
+    "name": "3秒敬語"
+  },
+  {
+    "slug": "60sec-site",
+    "name": "60sec.site"
+  },
+  {
+    "slug": "activepieces",
+    "name": "Activepieces"
+  },
+  {
+    "slug": "adcreativeai",
+    "name": "Adcreative.ai"
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly"
+  },
+  {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast"
+  },
+  {
+    "slug": "adobeexpress",
+    "name": "Adobe Express"
+  },
+  {
+    "slug": "agrigpt",
+    "name": "スーパー農家 トミさん/AgriGPT"
+  },
+  {
+    "slug": "ai-bijo-maker",
+    "name": "AI美女メーカー"
+  },
+  {
+    "slug": "ai-blogkun",
+    "name": "AIブログくん"
+  },
+  {
+    "slug": "ai-canva",
+    "name": "AI画像生成｜Canva"
+  },
+  {
+    "slug": "ai-chatkun",
+    "name": "AIチャットくん"
+  },
+  {
+    "slug": "ai-illustkun",
+    "name": "AIイラストくん"
+  },
+  {
+    "slug": "ai-image-generator-by-art-neurona",
+    "name": "AI Image Generator by ART Neurona"
+  },
+  {
+    "slug": "ai-mieru",
+    "name": "AIミエル"
+  },
+  {
+    "slug": "ai-ocr-rakusu",
+    "name": "AI-OCR らくスルー"
+  },
+  {
+    "slug": "ai-prompt-apps",
+    "name": "AIプロンプトアップス"
+  },
+  {
+    "slug": "ai-tutor",
+    "name": "AI tutor（AIチューター）"
+  },
+  {
+    "slug": "ai-video-suite-vimeo",
+    "name": "AI Video Suite – Vimeo"
+  },
+  {
+    "slug": "aider",
+    "name": "Aider"
+  },
+  {
+    "slug": "aiease",
+    "name": "AIEASE"
+  },
+  {
+    "slug": "aihom",
+    "name": "AIHom"
+  },
+  {
+    "slug": "ailead",
+    "name": "ailead"
+  },
+  {
+    "slug": "ainovelist",
+    "name": "AIのべりすと"
+  },
+  {
+    "slug": "aipicasso",
+    "name": "AIピカソ"
+  },
+  {
+    "slug": "aippt",
+    "name": "AiPPT"
+  },
+  {
+    "slug": "aiprofile-snow",
+    "name": "AIプロフィール SNOW（スノー）"
+  },
+  {
+    "slug": "airops",
+    "name": "Airops"
+  },
+  {
+    "slug": "aisakurasan",
+    "name": "AIさくらさん"
+  },
+  {
+    "slug": "aisateicloud",
+    "name": "SRE AI査定CLOUD 不動産査定"
+  },
+  {
+    "slug": "aiva",
+    "name": "AIVA"
+  },
+  {
+    "slug": "akool-ai",
+    "name": "AKOOL AI"
+  },
+  {
+    "slug": "amadeus-topline",
+    "name": "Amadeus Topline"
+  },
+  {
+    "slug": "amavie",
+    "name": "Amavie"
+  },
+  {
+    "slug": "amical",
+    "name": "Amical"
+  },
+  {
+    "slug": "anakin-ai",
+    "name": "Anakin AI"
+  },
+  {
+    "slug": "andi",
+    "name": "Andi Search"
+  },
+  {
+    "slug": "anifusion",
+    "name": "Anifusion（アニフュージョン）"
+  },
+  {
+    "slug": "animai",
+    "name": "Animai"
+  },
+  {
+    "slug": "animated-drawings",
+    "name": "Animated Drawings"
+  },
+  {
+    "slug": "anythingllm",
+    "name": "AnythingLLM"
+  },
+  {
+    "slug": "aquavoice",
+    "name": "Aqua Voice"
+  },
+  {
+    "slug": "aragon-ai",
+    "name": "Aragon AI"
+  },
+  {
+    "slug": "arcads",
+    "name": "Arcads"
+  },
+  {
+    "slug": "artbreeder",
+    "name": "Artbreeder"
+  },
+  {
+    "slug": "artflow",
+    "name": "artflow AI"
+  },
+  {
+    "slug": "assemblyai",
+    "name": "AssemblyAI"
+  },
+  {
+    "slug": "astria",
+    "name": "Astria"
+  },
+  {
+    "slug": "audiocraft",
+    "name": "AudioCraft｜Meta"
+  },
+  {
+    "slug": "auphonic",
+    "name": "Auphonic"
+  },
+  {
+    "slug": "autoblogging",
+    "name": "Autoblogging.ai"
+  },
+  {
+    "slug": "autodraw",
+    "name": "AutoDraw"
+  },
+  {
+    "slug": "autogpt",
+    "name": "AutoGPT"
+  },
+  {
+    "slug": "automemo",
+    "name": "AutoMemo"
+  },
+  {
+    "slug": "avaturn",
+    "name": "Avaturn"
+  },
+  {
+    "slug": "azure-chatgpt",
+    "name": "Azure ChatGPT"
+  },
+  {
+    "slug": "bae-hensachi",
+    "name": "映え偏差値"
+  },
+  {
+    "slug": "bananaimg-ai",
+    "name": "BananaImg AI"
+  },
+  {
+    "slug": "beautifulai",
+    "name": "beautiful.ai"
+  },
+  {
+    "slug": "beehiiv",
+    "name": "Beehiiv"
+  },
+  {
+    "slug": "bhuman-ai",
+    "name": "BHuman AI"
+  },
+  {
+    "slug": "bingimagecreator",
+    "name": "Bing Image Creator"
+  },
+  {
+    "slug": "blockadelabs",
+    "name": "Blockade Labs"
+  },
+  {
+    "slug": "bluedot",
+    "name": "Bluedot"
+  },
+  {
+    "slug": "bolt-ai",
+    "name": "bolt AI"
+  },
+  {
+    "slug": "boostdraft",
+    "name": "BoostDraft"
+  },
+  {
+    "slug": "brainfm",
+    "name": "Brain.fm"
+  },
+  {
+    "slug": "brandmark",
+    "name": "BRANDMARK"
+  },
+  {
+    "slug": "bratgpt",
+    "name": "BratGPT"
+  },
+  {
+    "slug": "brave-summarizer",
+    "name": "BRAVE Summarizer（要約）"
+  },
+  {
+    "slug": "browse-ai",
+    "name": "Browse AI"
+  },
+  {
+    "slug": "browser-use",
+    "name": "Browser Use"
+  },
+  {
+    "slug": "browserbase",
+    "name": "Browserbase"
+  },
+  {
+    "slug": "bubble",
+    "name": "Bubble.io"
+  },
+  {
+    "slug": "buildai",
+    "name": "Build AI"
+  },
+  {
+    "slug": "buildingminds",
+    "name": "BuildingMinds"
+  },
+  {
+    "slug": "buzztai",
+    "name": "BuzzTai（バズタイ）"
+  },
+  {
+    "slug": "captions",
+    "name": "Captions"
+  },
+  {
+    "slug": "catchy",
+    "name": "Catchy"
+  },
+  {
+    "slug": "cerebras-inference",
+    "name": "Cerebras Inference"
+  },
+  {
+    "slug": "characterai",
+    "name": "Character.AI"
+  },
+  {
+    "slug": "charapu",
+    "name": "キャラぷ（物語はキミ次第・AIチャットアプリ / 新次元チャットシミュレーション）"
+  },
+  {
+    "slug": "chatba",
+    "name": "ChatBA"
+  },
+  {
+    "slug": "chatbase",
+    "name": "Chatbase"
+  },
+  {
+    "slug": "chatbotkit",
+    "name": "ChatBotKit"
+  },
+  {
+    "slug": "chatbox",
+    "name": "Chatbox AI"
+  },
+  {
+    "slug": "chatdoc",
+    "name": "ChatDOC"
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT"
+  },
+  {
+    "slug": "chatpdf",
+    "name": "ChatPDF"
+  },
+  {
+    "slug": "chatplus",
+    "name": "Chat Plus"
+  },
+  {
+    "slug": "chatterbox",
+    "name": "Chatterbox"
+  },
+  {
+    "slug": "circleback",
+    "name": "Circleback"
+  },
+  {
+    "slug": "claude-code",
+    "name": "Claude Code"
+  },
+  {
+    "slug": "claude-cowork",
+    "name": "Claude Cowork"
+  },
+  {
+    "slug": "claude2",
+    "name": "Claude(クロード)"
+  },
+  {
+    "slug": "cleanup-pictures",
+    "name": "Cleanup.pictures"
+  },
+  {
+    "slug": "cleanvoice-ai",
+    "name": "Cleanvoice AI"
+  },
+  {
+    "slug": "cline",
+    "name": "Cline"
+  },
+  {
+    "slug": "cloudlegal",
+    "name": "クラウドリーガル"
+  },
+  {
+    "slug": "code-gpt",
+    "name": "CODE GPT"
+  },
+  {
+    "slug": "codeium",
+    "name": "Devin Desktop（旧Windsurf）"
+  },
+  {
+    "slug": "coderabbit",
+    "name": "CodeRabbit"
+  },
+  {
+    "slug": "cody",
+    "name": "Cody"
+  },
+  {
+    "slug": "coefont",
+    "name": "CoeFont (コエフォント)"
+  },
+  {
+    "slug": "cohere",
+    "name": "Cohere"
+  },
+  {
+    "slug": "colorgpt",
+    "name": "colorGPT"
+  },
+  {
+    "slug": "colourlab-ai",
+    "name": "Colourlab Ai"
+  },
+  {
+    "slug": "comet-browser",
+    "name": "Comet Browser"
+  },
+  {
+    "slug": "comfyui",
+    "name": "ComfyUI"
+  },
+  {
+    "slug": "comic-copilot",
+    "name": "Comic-Copilot（コミコパ）"
+  },
+  {
+    "slug": "commu",
+    "name": "COMMU"
+  },
+  {
+    "slug": "consensus",
+    "name": "Consensus"
+  },
+  {
+    "slug": "continue",
+    "name": "Continue"
+  },
+  {
+    "slug": "copainter",
+    "name": "copainter"
+  },
+  {
+    "slug": "copilot-in-power-pages",
+    "name": "Copilot in Power Pages"
+  },
+  {
+    "slug": "copyai",
+    "name": "Copy.ai"
+  },
+  {
+    "slug": "copyleaks",
+    "name": "Copyleaks"
+  },
+  {
+    "slug": "copymonkey",
+    "name": "CopyMonkey"
+  },
+  {
+    "slug": "cotomo",
+    "name": "Cotomo（コトモ）"
+  },
+  {
+    "slug": "coze",
+    "name": "Coze"
+  },
+  {
+    "slug": "cradle",
+    "name": "Cradle"
+  },
+  {
+    "slug": "craiyon",
+    "name": "Craiyon"
+  },
+  {
+    "slug": "create",
+    "name": "Anything（旧Create.xyz）"
+  },
+  {
+    "slug": "create-quiz-ai",
+    "name": "AIでかんたんクイズ生成"
+  },
+  {
+    "slug": "creatify",
+    "name": "Creatify"
+  },
+  {
+    "slug": "creative-drive",
+    "name": "Creative Drive"
+  },
+  {
+    "slug": "creatus-ai",
+    "name": "CREATUS.AI"
+  },
+  {
+    "slug": "creevo",
+    "name": "CREEVO"
+  },
+  {
+    "slug": "crepal",
+    "name": "CrePal"
+  },
+  {
+    "slug": "crewai",
+    "name": "CrewAI"
+  },
+  {
+    "slug": "cursor",
+    "name": "Cursor"
+  },
+  {
+    "slug": "d-id",
+    "name": "D-ID"
+  },
+  {
+    "slug": "dante-ai",
+    "name": "Dante AI"
+  },
+  {
+    "slug": "decktopus-ai",
+    "name": "Decktopus AI"
+  },
+  {
+    "slug": "deepgram",
+    "name": "Deepgram"
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek"
+  },
+  {
+    "slug": "descript",
+    "name": "Descript"
+  },
+  {
+    "slug": "designs-ai",
+    "name": "Designs AI"
+  },
+  {
+    "slug": "devin",
+    "name": "Devin"
+  },
+  {
+    "slug": "devpass",
+    "name": "DevPass"
+  },
+  {
+    "slug": "dia-browser",
+    "name": "Dia Browser"
+  },
+  {
+    "slug": "dialogflow",
+    "name": "Dialogflow"
+  },
+  {
+    "slug": "diffusionbee",
+    "name": "DiffusionBee"
+  },
+  {
+    "slug": "dify-ai",
+    "name": "Dify"
+  },
+  {
+    "slug": "docsbotai",
+    "name": "DocsBot AI"
+  },
+  {
+    "slug": "docus",
+    "name": "Docus AI"
+  },
+  {
+    "slug": "domoai",
+    "name": "DomoAI"
+  },
+  {
+    "slug": "dorsai",
+    "name": "Dors.AI"
+  },
+  {
+    "slug": "draw3d",
+    "name": "Draw3D"
+  },
+  {
+    "slug": "dreamfriend",
+    "name": "ドリームフレンド"
+  },
+  {
+    "slug": "dropbox-dash",
+    "name": "Dropbox Dash"
+  },
+  {
+    "slug": "drumloop-ai",
+    "name": "Drumloop AI"
+  },
+  {
+    "slug": "eas",
+    "name": "eas（イース）"
+  },
+  {
+    "slug": "easemate-chatpdf",
+    "name": "EaseMate ChatPDF"
+  },
+  {
+    "slug": "easy-peasyai",
+    "name": "Easy-Peasy.AI"
+  },
+  {
+    "slug": "ebsynth",
+    "name": "EbSynth"
+  },
+  {
+    "slug": "eightify",
+    "name": "Eightify"
+  },
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs"
+  },
+  {
+    "slug": "elsa-speak",
+    "name": "ELSA Speak"
+  },
+  {
+    "slug": "emergent",
+    "name": "Emergent"
+  },
+  {
+    "slug": "endel",
+    "name": "Endel"
+  },
+  {
+    "slug": "epidemic-sound",
+    "name": "Epidemic Sound"
+  },
+  {
+    "slug": "es-maker",
+    "name": "ES Maker"
+  },
+  {
+    "slug": "esnotatsujin",
+    "name": "ESの達人｜ONE CAREER"
+  },
+  {
+    "slug": "exa",
+    "name": "Exa（旧Metaphor）"
+  },
+  {
+    "slug": "explainpaper",
+    "name": "Explainpaper"
+  },
+  {
+    "slug": "f5-tts",
+    "name": "F5-TTS"
+  },
+  {
+    "slug": "fathom",
+    "name": "Fathom"
+  },
+  {
+    "slug": "felo",
+    "name": "Felo"
+  },
+  {
+    "slug": "figma-ai",
+    "name": "Figma AI"
+  },
+  {
+    "slug": "finchat",
+    "name": "FinChat.io"
+  },
+  {
+    "slug": "fineshare",
+    "name": "FineShare Fine Cam"
+  },
+  {
+    "slug": "fireflies-ai",
+    "name": "Fireflies.ai"
+  },
+  {
+    "slug": "fish-audio",
+    "name": "Fish Audio"
+  },
+  {
+    "slug": "flairai",
+    "name": "FlairAI"
+  },
+  {
+    "slug": "flexclip",
+    "name": "FlexClip"
+  },
+  {
+    "slug": "flick-ai",
+    "name": "Flick AI"
+  },
+  {
+    "slug": "fliki",
+    "name": "Fliki"
+  },
+  {
+    "slug": "flova",
+    "name": "Flova"
+  },
+  {
+    "slug": "fooocus",
+    "name": "Fooocus"
+  },
+  {
+    "slug": "fotor",
+    "name": "Fotor"
+  },
+  {
+    "slug": "framer-ai",
+    "name": "Framer AI"
+  },
+  {
+    "slug": "frase",
+    "name": "Frase"
+  },
+  {
+    "slug": "gamma",
+    "name": "Gamma"
+  },
+  {
+    "slug": "gear-indigo",
+    "name": "GEAR.indigo"
+  },
+  {
+    "slug": "gencraft",
+    "name": "Gencraft"
+  },
+  {
+    "slug": "genspark-ai",
+    "name": "Genspark AI"
+  },
+  {
+    "slug": "getfloorplan",
+    "name": "GetFloorPlan"
+  },
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot"
+  },
+  {
+    "slug": "gitmind-ai",
+    "name": "GitMind AI"
+  },
+  {
+    "slug": "glarity",
+    "name": "Glarity"
+  },
+  {
+    "slug": "glasp",
+    "name": "Glasp"
+  },
+  {
+    "slug": "gmo-sign",
+    "name": "電子印鑑GMOサイン"
+  },
+  {
+    "slug": "godmode",
+    "name": "Godmode AI"
+  },
+  {
+    "slug": "google-ai-studio",
+    "name": "Google AI Studio"
+  },
+  {
+    "slug": "google-antigravity",
+    "name": "Google Antigravity"
+  },
+  {
+    "slug": "google-bard-2",
+    "name": "Google Bard"
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini"
+  },
+  {
+    "slug": "google-stitch",
+    "name": "Google Stitch"
+  },
+  {
+    "slug": "google-veo",
+    "name": "Google Veo"
+  },
+  {
+    "slug": "gpt-engineer",
+    "name": "GPT Engineer"
+  },
+  {
+    "slug": "gpt4all",
+    "name": "GPT4All"
+  },
+  {
+    "slug": "gptgo",
+    "name": "GPTGO AI"
+  },
+  {
+    "slug": "gptinf",
+    "name": "GPTinf"
+  },
+  {
+    "slug": "gptzero",
+    "name": "GPTZero"
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly"
+  },
+  {
+    "slug": "granola",
+    "name": "Granola"
+  },
+  {
+    "slug": "grok",
+    "name": "Grok"
+  },
+  {
+    "slug": "grok-bot",
+    "name": "Grok Bot"
+  },
+  {
+    "slug": "gumloop",
+    "name": "Gumloop"
+  },
+  {
+    "slug": "hai2mail",
+    "name": "ラクス 配配メール"
+  },
+  {
+    "slug": "hailuo-ai",
+    "name": "Hailuo AI"
+  },
+  {
+    "slug": "haiper-ai",
+    "name": "Haiper AI"
+  },
+  {
+    "slug": "handy-dictation",
+    "name": "Handy"
+  },
+  {
+    "slug": "happycapy",
+    "name": "HappyCapy"
+  },
+  {
+    "slug": "harpa-ai",
+    "name": "HARPA AI"
+  },
+  {
+    "slug": "hatchful",
+    "name": "Hatchful"
+  },
+  {
+    "slug": "hautechai",
+    "name": "HautechAI"
+  },
+  {
+    "slug": "helloboss",
+    "name": "HelloBoss"
+  },
+  {
+    "slug": "heygen",
+    "name": "HeyGen"
+  },
+  {
+    "slug": "higgsfield",
+    "name": "Higgsfield"
+  },
+  {
+    "slug": "hubble",
+    "name": "Hubble"
+  },
+  {
+    "slug": "huemint",
+    "name": "Huemint"
+  },
+  {
+    "slug": "hugging-face",
+    "name": "Hugging Face"
+  },
+  {
+    "slug": "humata",
+    "name": "Humata"
+  },
+  {
+    "slug": "hume-ai",
+    "name": "Hume AI"
+  },
+  {
+    "slug": "hypefury",
+    "name": "Hypefury"
+  },
+  {
+    "slug": "hypotenuse-ai",
+    "name": "Hypotenuse AI"
+  },
+  {
+    "slug": "ideamap-ai",
+    "name": "Ideamap AI"
+  },
+  {
+    "slug": "ideogram-ai",
+    "name": "Ideogram AI"
+  },
+  {
+    "slug": "imagefx",
+    "name": "ImageFX – Google Lab"
+  },
+  {
+    "slug": "insmind",
+    "name": "insMind"
+  },
+  {
+    "slug": "intercom-fin",
+    "name": "Intercom Fin"
+  },
+  {
+    "slug": "interiorai",
+    "name": "Interior AI"
+  },
+  {
+    "slug": "invideo-ai",
+    "name": "invideo AI"
+  },
+  {
+    "slug": "invokeai",
+    "name": "InvokeAI"
+  },
+  {
+    "slug": "invoxjp",
+    "name": "invox 受取請求書"
+  },
+  {
+    "slug": "ippuku",
+    "name": "IPPUKU（イップク）"
+  },
+  {
+    "slug": "irusiru",
+    "name": "イルシル"
+  },
+  {
+    "slug": "jan",
+    "name": "Jan"
+  },
+  {
+    "slug": "japan-ai",
+    "name": "JAPAN AI"
+  },
+  {
+    "slug": "jenni-ai",
+    "name": "Jenni AI"
+  },
+  {
+    "slug": "jimdo",
+    "name": "ジンドゥー（Jimdo） AIビルダー"
+  },
+  {
+    "slug": "kaiber-ai",
+    "name": "Kaiber AI"
+  },
+  {
+    "slug": "kamui-ai",
+    "name": "神威（KAMUI）"
+  },
+  {
+    "slug": "keak",
+    "name": "Keak"
+  },
+  {
+    "slug": "khanmigo",
+    "name": "Khanmigo"
+  },
+  {
+    "slug": "kickresume",
+    "name": "kickresume"
+  },
+  {
+    "slug": "kilo-code",
+    "name": "Kilo Code"
+  },
+  {
+    "slug": "kimi-ai",
+    "name": "Kimi AI"
+  },
+  {
+    "slug": "kiro",
+    "name": "Kiro"
+  },
+  {
+    "slug": "kits-ai",
+    "name": "Kits AI"
+  },
+  {
+    "slug": "klap",
+    "name": "Klap"
+  },
+  {
+    "slug": "kling-ai",
+    "name": "Kling AI"
+  },
+  {
+    "slug": "krea-ai",
+    "name": "Krea AI"
+  },
+  {
+    "slug": "krisp",
+    "name": "Krisp"
+  },
+  {
+    "slug": "lalal-ai",
+    "name": "LALAL.AI"
+  },
+  {
+    "slug": "langgraph",
+    "name": "LangGraph"
+  },
+  {
+    "slug": "language-reactor",
+    "name": "Language Reactor"
+  },
+  {
+    "slug": "languagetool",
+    "name": "LanguageTool"
+  },
+  {
+    "slug": "lawflow",
+    "name": "LawFlow"
+  },
+  {
+    "slug": "lecheck",
+    "name": "LeCHECK"
+  },
+  {
+    "slug": "legal-library",
+    "name": "LEGAL LIBRARY"
+  },
+  {
+    "slug": "legalforce",
+    "name": "LegalOn（リーガルオン）"
+  },
+  {
+    "slug": "leonardo-ai",
+    "name": "Leonardo.Ai"
+  },
+  {
+    "slug": "letsenhance",
+    "name": "LetsEnhance"
+  },
+  {
+    "slug": "lexica",
+    "name": "Lexica"
+  },
+  {
+    "slug": "liner-ai",
+    "name": "LINER AI（ライナー）"
+  },
+  {
+    "slug": "litellm",
+    "name": "LiteLLM（旧Berri）"
+  },
+  {
+    "slug": "llama",
+    "name": "Llama"
+  },
+  {
+    "slug": "llama-cpp",
+    "name": "llama.cpp"
+  },
+  {
+    "slug": "lm-studio",
+    "name": "LM Studio"
+  },
+  {
+    "slug": "localai",
+    "name": "LocalAI"
+  },
+  {
+    "slug": "logoai",
+    "name": "LogoAI"
+  },
+  {
+    "slug": "longshot",
+    "name": "LongShot"
+  },
+  {
+    "slug": "looka",
+    "name": "Looka"
+  },
+  {
+    "slug": "loom",
+    "name": "Loom"
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable"
+  },
+  {
+    "slug": "luma-ai",
+    "name": "Luma AI（Dream Machine）"
+  },
+  {
+    "slug": "lumeflow-ai",
+    "name": "LumeFlow AI"
+  },
+  {
+    "slug": "lumen5",
+    "name": "Lumen5"
+  },
+  {
+    "slug": "macaron-ai",
+    "name": "Macaron AI"
+  },
+  {
+    "slug": "macgpt",
+    "name": "MacGPT"
+  },
+  {
+    "slug": "macwhisper",
+    "name": "MacWhisper"
+  },
+  {
+    "slug": "magespace",
+    "name": "mage.space"
+  },
+  {
+    "slug": "magic-eraser",
+    "name": "Magic Eraser"
+  },
+  {
+    "slug": "magic-studio",
+    "name": "Magic Studio"
+  },
+  {
+    "slug": "magical",
+    "name": "Magical"
+  },
+  {
+    "slug": "magicschool-ai",
+    "name": "MagicSchool AI"
+  },
+  {
+    "slug": "magicslides",
+    "name": "MagicSlides"
+  },
+  {
+    "slug": "magicss",
+    "name": "magicss"
+  },
+  {
+    "slug": "magna-mintflag",
+    "name": "マグナとふしぎの少女"
+  },
+  {
+    "slug": "magnific",
+    "name": "Magnific"
+  },
+  {
+    "slug": "make",
+    "name": "Make"
+  },
+  {
+    "slug": "manus",
+    "name": "Manus"
+  },
+  {
+    "slug": "mapify",
+    "name": "Mapify"
+  },
+  {
+    "slug": "mastra",
+    "name": "Mastra"
+  },
+  {
+    "slug": "mercury-coder",
+    "name": "Mercury Coder"
+  },
+  {
+    "slug": "merlin",
+    "name": "Merlin"
+  },
+  {
+    "slug": "meshy",
+    "name": "Meshy"
+  },
+  {
+    "slug": "microsoft-365-copilot",
+    "name": "Microsoft 365 Copilot"
+  },
+  {
+    "slug": "microsoft-designer",
+    "name": "Microsoft Designer"
+  },
+  {
+    "slug": "microsoftloop",
+    "name": "Microsoft Loop"
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney(ミッドジャーニー)"
+  },
+  {
+    "slug": "mieruka-engine",
+    "name": "見える化エンジン"
+  },
+  {
+    "slug": "mikiwame",
+    "name": "ミキワメ AI"
+  },
+  {
+    "slug": "mindmapai",
+    "name": "マインドマップAI"
+  },
+  {
+    "slug": "minimax-design",
+    "name": "MiniMax Design"
+  },
+  {
+    "slug": "miro",
+    "name": "Miro"
+  },
+  {
+    "slug": "mistral-vibe",
+    "name": "Mistral Vibe"
+  },
+  {
+    "slug": "modl",
+    "name": "MODL AI"
+  },
+  {
+    "slug": "moises",
+    "name": "Moises"
+  },
+  {
+    "slug": "moltbook-ai",
+    "name": "Moltbook AI"
+  },
+  {
+    "slug": "monica",
+    "name": "Monica"
+  },
+  {
+    "slug": "moonbeam",
+    "name": "Moonbeam"
+  },
+  {
+    "slug": "mootion",
+    "name": "Mootion"
+  },
+  {
+    "slug": "mosaic-ai",
+    "name": "Mosaic AI"
+  },
+  {
+    "slug": "movmi",
+    "name": "Movmi"
+  },
+  {
+    "slug": "msty",
+    "name": "Msty"
+  },
+  {
+    "slug": "mubert",
+    "name": "Mubert"
+  },
+  {
+    "slug": "murf-ai",
+    "name": "Murf AI"
+  },
+  {
+    "slug": "musenet",
+    "name": "MuseNet"
+  },
+  {
+    "slug": "music-demixer",
+    "name": "Music Demixer"
+  },
+  {
+    "slug": "musicfx",
+    "name": "MusicFX"
+  },
+  {
+    "slug": "musicfy",
+    "name": "Musicfy"
+  },
+  {
+    "slug": "myaskai",
+    "name": "MyAskAI"
+  },
+  {
+    "slug": "mymap-ai",
+    "name": "MyMap AI"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n"
+  },
+  {
+    "slug": "namecheap-logo-maker",
+    "name": "Namecheap Logo Maker"
+  },
+  {
+    "slug": "namelix",
+    "name": "Namelix"
+  },
+  {
+    "slug": "nando-ai",
+    "name": "Nando.ai"
+  },
+  {
+    "slug": "nano-banana-2",
+    "name": "Nano Banana 2"
+  },
+  {
+    "slug": "napkin-ai",
+    "name": "Napkin AI"
+  },
+  {
+    "slug": "nebius-token-factory",
+    "name": "Nebius Token Factory"
+  },
+  {
+    "slug": "nightcafe",
+    "name": "NightCafe（ナイトカフェ）"
+  },
+  {
+    "slug": "nijijourney",
+    "name": "にじジャーニー"
+  },
+  {
+    "slug": "nolang",
+    "name": "NoLang"
+  },
+  {
+    "slug": "nordpass",
+    "name": "NordPass"
+  },
+  {
+    "slug": "nordvpn",
+    "name": "NordVPN"
+  },
+  {
+    "slug": "notebooklm",
+    "name": "Gemini Notebook（旧NotebookLM）"
+  },
+  {
+    "slug": "notegpt",
+    "name": "NoteGPT"
+  },
+  {
+    "slug": "notionai",
+    "name": "Notion AI"
+  },
+  {
+    "slug": "notta",
+    "name": "Notta"
+  },
+  {
+    "slug": "novelai-2",
+    "name": "NovelAI（ノベルAI）"
+  },
+  {
+    "slug": "oasis-ai",
+    "name": "OASIS AI"
+  },
+  {
+    "slug": "obsidian",
+    "name": "Obsidian"
+  },
+  {
+    "slug": "ocoya",
+    "name": "Ocoya"
+  },
+  {
+    "slug": "octoparse",
+    "name": "Octoparse"
+  },
+  {
+    "slug": "olga",
+    "name": "OLGA"
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama"
+  },
+  {
+    "slug": "onlook",
+    "name": "Onlook"
+  },
+  {
+    "slug": "open-interpreter",
+    "name": "Open Interpreter"
+  },
+  {
+    "slug": "open-webui",
+    "name": "Open WebUI"
+  },
+  {
+    "slug": "openai-codex",
+    "name": "OpenAI Codex"
+  },
+  {
+    "slug": "openart",
+    "name": "OpenArt"
+  },
+  {
+    "slug": "openclaw",
+    "name": "OpenClaw（旧Clawdbot/Moltbot）"
+  },
+  {
+    "slug": "opencode",
+    "name": "OpenCode"
+  },
+  {
+    "slug": "openevidence",
+    "name": "OpenEvidence"
+  },
+  {
+    "slug": "openmanus",
+    "name": "OpenManus"
+  },
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter"
+  },
+  {
+    "slug": "opusclip",
+    "name": "OpusClip"
+  },
+  {
+    "slug": "orcarouter",
+    "name": "OrcaRouter"
+  },
+  {
+    "slug": "originality-ai",
+    "name": "ORIGINALITY.AI"
+  },
+  {
+    "slug": "orimon-ai",
+    "name": "Orimon.ai"
+  },
+  {
+    "slug": "oshiai",
+    "name": "OSHIAI"
+  },
+  {
+    "slug": "otter",
+    "name": "Otter AI"
+  },
+  {
+    "slug": "paintsundo",
+    "name": "PaintsUndo"
+  },
+  {
+    "slug": "patentfield",
+    "name": "Patentfield"
+  },
+  {
+    "slug": "patterned",
+    "name": "Patterned AI"
+  },
+  {
+    "slug": "pebblely",
+    "name": "Pebblely"
+  },
+  {
+    "slug": "penpot",
+    "name": "Penpot"
+  },
+  {
+    "slug": "perplexity-ai",
+    "name": "Perplexity"
+  },
+  {
+    "slug": "photo-ai",
+    "name": "Photo AI"
+  },
+  {
+    "slug": "photoroom",
+    "name": "Photoroom"
+  },
+  {
+    "slug": "piclumen",
+    "name": "PicLumen"
+  },
+  {
+    "slug": "pictor-app",
+    "name": "AIイラスト 画像生成AI「Pictor」"
+  },
+  {
+    "slug": "pictory-ai",
+    "name": "Pictory AI"
+  },
+  {
+    "slug": "picwonderful-ai",
+    "name": "picwonderful AI"
+  },
+  {
+    "slug": "pieces",
+    "name": "Pieces"
+  },
+  {
+    "slug": "pikalabs",
+    "name": "Pika Labs"
+  },
+  {
+    "slug": "pinokio",
+    "name": "Pinokio"
+  },
+  {
+    "slug": "pippit",
+    "name": "Pippit"
+  },
+  {
+    "slug": "pixai",
+    "name": "PixAI"
+  },
+  {
+    "slug": "pixelaai",
+    "name": "Pixela AI"
+  },
+  {
+    "slug": "pixelcut",
+    "name": "Pixelcut"
+  },
+  {
+    "slug": "pixverse",
+    "name": "PixVerse"
+  },
+  {
+    "slug": "planner5d",
+    "name": "Planner 5D"
+  },
+  {
+    "slug": "plaud-note",
+    "name": "PLAUD NOTE"
+  },
+  {
+    "slug": "playground-ai",
+    "name": "Playground AI"
+  },
+  {
+    "slug": "plus-ai",
+    "name": "Plus AI"
+  },
+  {
+    "slug": "podcastle",
+    "name": "Podcastle"
+  },
+  {
+    "slug": "poe",
+    "name": "Poe"
+  },
+  {
+    "slug": "pogee",
+    "name": "Pogee"
+  },
+  {
+    "slug": "pollo-ai",
+    "name": "Pollo AI"
+  },
+  {
+    "slug": "popai",
+    "name": "PopAi"
+  },
+  {
+    "slug": "postiz",
+    "name": "Postiz"
+  },
+  {
+    "slug": "postwise",
+    "name": "postwise"
+  },
+  {
+    "slug": "powerpresentai",
+    "name": "Powerpresent AI"
+  },
+  {
+    "slug": "praio",
+    "name": "書類選考AI PraiO（プライオ）"
+  },
+  {
+    "slug": "predict-ai",
+    "name": "Predict AI"
+  },
+  {
+    "slug": "presentations-ai",
+    "name": "Presentations.AI"
+  },
+  {
+    "slug": "prismix-ai",
+    "name": "Prismix AI"
+  },
+  {
+    "slug": "privategpt",
+    "name": "PrivateGPT"
+  },
+  {
+    "slug": "producerai",
+    "name": "ProducerAI（旧Riffusion）"
+  },
+  {
+    "slug": "profile-picture-ai",
+    "name": "Profile Picture AI"
+  },
+  {
+    "slug": "promptitude",
+    "name": "Promptitude.io"
+  },
+  {
+    "slug": "public-prompts",
+    "name": "Public Prompts AI"
+  },
+  {
+    "slug": "pydantic-ai",
+    "name": "PydanticAI"
+  },
+  {
+    "slug": "qoder",
+    "name": "Qoder"
+  },
+  {
+    "slug": "qrcode-stockimg",
+    "name": "QRコード生成 – STOCKIMG.AI"
+  },
+  {
+    "slug": "questions-craft",
+    "name": "しつもんクラフト"
+  },
+  {
+    "slug": "quillbot-paraphraser",
+    "name": "Quillbot"
+  },
+  {
+    "slug": "quizgecko",
+    "name": "Quizgecko"
+  },
+  {
+    "slug": "raccoon-ai",
+    "name": "Raccoon AI"
+  },
+  {
+    "slug": "ragflow",
+    "name": "RAGFlow"
+  },
+  {
+    "slug": "rakurin",
+    "name": "Rakurin（ラクリン）"
+  },
+  {
+    "slug": "raphael-ai",
+    "name": "Raphael AI"
+  },
+  {
+    "slug": "rask-ai",
+    "name": "RASK AI"
+  },
+  {
+    "slug": "read-ai",
+    "name": "Read AI"
+  },
+  {
+    "slug": "readme-text-to-speech-rea",
+    "name": "テキスト読み上げ｜Chrome拡張機能"
+  },
+  {
+    "slug": "readpartner-ai",
+    "name": "ReadPartner AI"
+  },
+  {
+    "slug": "reccloud",
+    "name": "RecCloud"
+  },
+  {
+    "slug": "reclaim-ai",
+    "name": "Reclaim.ai"
+  },
+  {
+    "slug": "recraft-ai",
+    "name": "Recraft AI"
+  },
+  {
+    "slug": "reimagine-home",
+    "name": "REimagine Home"
+  },
+  {
+    "slug": "relevance-ai",
+    "name": "Relevance AI"
+  },
+  {
+    "slug": "relume",
+    "name": "Relume"
+  },
+  {
+    "slug": "remini",
+    "name": "Remini"
+  },
+  {
+    "slug": "remio-ai",
+    "name": "remio AI"
+  },
+  {
+    "slug": "remotion",
+    "name": "Remotion"
+  },
+  {
+    "slug": "renderforest",
+    "name": "Renderforest"
+  },
+  {
+    "slug": "replika",
+    "name": "Replika（レプリカ）"
+  },
+  {
+    "slug": "replit",
+    "name": "Replit"
+  },
+  {
+    "slug": "replit-agent",
+    "name": "Replit Agent"
+  },
+  {
+    "slug": "researchrabbit",
+    "name": "ResearchRabbit"
+  },
+  {
+    "slug": "resemble",
+    "name": "Resemble.AI"
+  },
+  {
+    "slug": "reshot-ai",
+    "name": "Reshot AI"
+  },
+  {
+    "slug": "resumy-ai",
+    "name": "RESUMY.ai"
+  },
+  {
+    "slug": "retell-ai",
+    "name": "Retell AI"
+  },
+  {
+    "slug": "reve",
+    "name": "Reve"
+  },
+  {
+    "slug": "ricoh-cloudocr",
+    "name": "RICOH 受領請求書サービス"
+  },
+  {
+    "slug": "rimo-voice",
+    "name": "Rimo Voice"
+  },
+  {
+    "slug": "roam-around",
+    "name": "Roam Around AI"
+  },
+  {
+    "slug": "rork",
+    "name": "Rork"
+  },
+  {
+    "slug": "rows-ai",
+    "name": "Rows AI"
+  },
+  {
+    "slug": "runway",
+    "name": "Runway"
+  },
+  {
+    "slug": "saborot",
+    "name": "SABOROT"
+  },
+  {
+    "slug": "sapot-san",
+    "name": "サポットさん"
+  },
+  {
+    "slug": "scenario",
+    "name": "Scenario"
+  },
+  {
+    "slug": "scholarcy",
+    "name": "Scholarcy"
+  },
+  {
+    "slug": "scispace",
+    "name": "SciSpace"
+  },
+  {
+    "slug": "scisummary",
+    "name": "SciSummary"
+  },
+  {
+    "slug": "screeen-studio",
+    "name": "Screeen Studio"
+  },
+  {
+    "slug": "scribe",
+    "name": "Scribe"
+  },
+  {
+    "slug": "seaart-ai",
+    "name": "SeaArt AI"
+  },
+  {
+    "slug": "segmind",
+    "name": "Segmind"
+  },
+  {
+    "slug": "sellerpic",
+    "name": "SellerPic"
+  },
+  {
+    "slug": "sheetai-app",
+    "name": "SheetAI.app"
+  },
+  {
+    "slug": "shodo",
+    "name": "Shodo"
+  },
+  {
+    "slug": "shutterstockai",
+    "name": "Shuttestock.AI"
+  },
+  {
+    "slug": "sider-ai",
+    "name": "Sider AI"
+  },
+  {
+    "slug": "sintra-ai",
+    "name": "Sintra AI"
+  },
+  {
+    "slug": "skybox-lab",
+    "name": "Skybox Lab｜Blockade Labs"
+  },
+  {
+    "slug": "skywork-super-agents",
+    "name": "Skywork Super Agents"
+  },
+  {
+    "slug": "slidesgpt",
+    "name": "SlidesGPT"
+  },
+  {
+    "slug": "slidespeak",
+    "name": "SlideSpeak"
+  },
+  {
+    "slug": "slogan-maker-shopify",
+    "name": "スローガンメーカー｜shopify"
+  },
+  {
+    "slug": "solvea-voc-ai",
+    "name": "Solvea（VOC.AI）"
+  },
+  {
+    "slug": "songr",
+    "name": "SongR"
+  },
+  {
+    "slug": "sora",
+    "name": "Sora"
+  },
+  {
+    "slug": "soundraw",
+    "name": "SOUNDRAW"
+  },
+  {
+    "slug": "speak",
+    "name": "Speak（スピーク）"
+  },
+  {
+    "slug": "speechify",
+    "name": "Speechify"
+  },
+  {
+    "slug": "spine",
+    "name": "Spine"
+  },
+  {
+    "slug": "spline",
+    "name": "Spline"
+  },
+  {
+    "slug": "stable-audio",
+    "name": "Stable Audio"
+  },
+  {
+    "slug": "stockimgai",
+    "name": "STOCKIMG AI"
+  },
+  {
+    "slug": "studyfetch",
+    "name": "StudyFetch"
+  },
+  {
+    "slug": "suno-ai",
+    "name": "Suno AI"
+  },
+  {
+    "slug": "superhuman",
+    "name": "SUPERHUMAN"
+  },
+  {
+    "slug": "supermeme-ai",
+    "name": "Supermeme AI"
+  },
+  {
+    "slug": "superwall",
+    "name": "Superwall"
+  },
+  {
+    "slug": "superwhisper",
+    "name": "Superwhisper"
+  },
+  {
+    "slug": "swapanything",
+    "name": "SwapAnything"
+  },
+  {
+    "slug": "synclub",
+    "name": "SynClub（シンクラブ / SynClub: AIキャラクター作成＆チャット）"
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia"
+  },
+  {
+    "slug": "tabnine",
+    "name": "Tabnine"
+  },
+  {
+    "slug": "tactiq",
+    "name": "Tactiq"
+  },
+  {
+    "slug": "talkie",
+    "name": "Talkie（トーキー / Talkie: Soulful AI）"
+  },
+  {
+    "slug": "tanka",
+    "name": "TANKA"
+  },
+  {
+    "slug": "taplio-ai",
+    "name": "Taplio AI"
+  },
+  {
+    "slug": "taqsie",
+    "name": "TAQSIE（タクシエ）"
+  },
+  {
+    "slug": "tarotap",
+    "name": "Tarotap"
+  },
+  {
+    "slug": "taskade",
+    "name": "Taskade"
+  },
+  {
+    "slug": "tavus",
+    "name": "Tavus"
+  },
+  {
+    "slug": "tekmatix",
+    "name": "Tekmatix"
+  },
+  {
+    "slug": "tella-ai",
+    "name": "Tella AI"
+  },
+  {
+    "slug": "tidycal",
+    "name": "TidyCal"
+  },
+  {
+    "slug": "tldv",
+    "name": "tl;dv"
+  },
+  {
+    "slug": "tone-transfer",
+    "name": "Tone Transfer"
+  },
+  {
+    "slug": "topaz-photo",
+    "name": "Topaz Photo"
+  },
+  {
+    "slug": "topview",
+    "name": "TopView"
+  },
+  {
+    "slug": "trae",
+    "name": "TRAE"
+  },
+  {
+    "slug": "transcope",
+    "name": "Transcope"
+  },
+  {
+    "slug": "tripo-ai",
+    "name": "Tripo AI"
+  },
+  {
+    "slug": "tugan-ai",
+    "name": "Tugan.ai"
+  },
+  {
+    "slug": "typefully",
+    "name": "Typefully"
+  },
+  {
+    "slug": "typeless",
+    "name": "Typeless"
+  },
+  {
+    "slug": "uberduck-ai",
+    "name": "Uberduck AI"
+  },
+  {
+    "slug": "udio-ai",
+    "name": "Udio AI"
+  },
+  {
+    "slug": "uizard",
+    "name": "uizard"
+  },
+  {
+    "slug": "unity-muse",
+    "name": "Unity Muse"
+  },
+  {
+    "slug": "unity-sentis",
+    "name": "Unity Sentis"
+  },
+  {
+    "slug": "upscayl",
+    "name": "Upscayl"
+  },
+  {
+    "slug": "userlocalai-textmining",
+    "name": "User Local AIテキストマイニング"
+  },
+  {
+    "slug": "v0-by-vercel",
+    "name": "v0 by Vercel"
+  },
+  {
+    "slug": "validator-ai",
+    "name": "Validator AI"
+  },
+  {
+    "slug": "vanceai",
+    "name": "VanceAI描画"
+  },
+  {
+    "slug": "vapi",
+    "name": "Vapi"
+  },
+  {
+    "slug": "varygoodkun",
+    "name": "お絵描きばりぐっどくん"
+  },
+  {
+    "slug": "vidalytics",
+    "name": "VIDALYTICS"
+  },
+  {
+    "slug": "videofx",
+    "name": "VideoFX"
+  },
+  {
+    "slug": "videotoblog",
+    "name": "Video To Blog"
+  },
+  {
+    "slug": "vidiq-ai",
+    "name": "VidIQ AI"
+  },
+  {
+    "slug": "vidnoz-ai",
+    "name": "Vidnoz AI"
+  },
+  {
+    "slug": "vidu",
+    "name": "Vidu"
+  },
+  {
+    "slug": "vidyo",
+    "name": "quso.ai（旧 vidyo.ai）"
+  },
+  {
+    "slug": "viggle-ai",
+    "name": "Viggle AI"
+  },
+  {
+    "slug": "viralfindr-ai",
+    "name": "ViralFindr AI"
+  },
+  {
+    "slug": "vizard-ai",
+    "name": "Vizard AI"
+  },
+  {
+    "slug": "vizcom",
+    "name": "Vizcom AI"
+  },
+  {
+    "slug": "vmeg",
+    "name": "VMEG"
+  },
+  {
+    "slug": "voice-ai",
+    "name": "Voice AI"
+  },
+  {
+    "slug": "voiceflow",
+    "name": "Voiceflow"
+  },
+  {
+    "slug": "voicemaker",
+    "name": "Voicemaker"
+  },
+  {
+    "slug": "voicenotes",
+    "name": "Voicenotes"
+  },
+  {
+    "slug": "vondy",
+    "name": "Vondy"
+  },
+  {
+    "slug": "vozo-ai",
+    "name": "Vozo AI"
+  },
+  {
+    "slug": "vrew",
+    "name": "Vrew"
+  },
+  {
+    "slug": "waifulabs",
+    "name": "WaifuLabs"
+  },
+  {
+    "slug": "watermelon-ai",
+    "name": "Watermelon AI"
+  },
+  {
+    "slug": "waymark",
+    "name": "Waymark"
+  },
+  {
+    "slug": "weabee",
+    "name": "Weabee"
+  },
+  {
+    "slug": "wisdolia",
+    "name": "Wisdolia AI"
+  },
+  {
+    "slug": "wisocr-panasonic",
+    "name": "WisOCR｜Panasonic"
+  },
+  {
+    "slug": "wispr-flow",
+    "name": "Wispr Flow"
+  },
+  {
+    "slug": "wix-ai-builder",
+    "name": "Wix AI Website Builder"
+  },
+  {
+    "slug": "wolframalpha",
+    "name": "WolframAlpha"
+  },
+  {
+    "slug": "wondercraft-ai",
+    "name": "Wondercraft AI"
+  },
+  {
+    "slug": "wondershare-virbo",
+    "name": "Wondershare Virbo"
+  },
+  {
+    "slug": "wonderstudio",
+    "name": "Wonder Studio（ワンダースタジオ）"
+  },
+  {
+    "slug": "writer",
+    "name": "Writer"
+  },
+  {
+    "slug": "writesonic",
+    "name": "Writesonic"
+  },
+  {
+    "slug": "wtfdoesthiscompanydo",
+    "name": "WTF Does This Company Do?"
+  },
+  {
+    "slug": "xaris",
+    "name": "Xaris（カリス）"
+  },
+  {
+    "slug": "xpression-camera",
+    "name": "Xpression Camera"
+  },
+  {
+    "slug": "xserver-vps",
+    "name": "XServer VPS"
+  },
+  {
+    "slug": "xtep",
+    "name": "XTEP"
+  },
+  {
+    "slug": "yoodli",
+    "name": "Yoodli"
+  },
+  {
+    "slug": "youware",
+    "name": "YouWare"
+  },
+  {
+    "slug": "zendesk",
+    "name": "Zendesk"
+  },
+  {
+    "slug": "zeta",
+    "name": "Zeta（ゼタ）"
+  },
+  {
+    "slug": "zillowzestimate",
+    "name": "Zillow Zestimate"
+  }
+]
